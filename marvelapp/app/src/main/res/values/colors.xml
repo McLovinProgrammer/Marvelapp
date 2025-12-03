@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="marvel_red">#ED1D24</color>
+    <color name="marvel_red_dark">#C1191E</color>
+    <color name="marvel_black">#202020</color>
+    <color name="marvel_white">#FFFFFF</color>
+    <color name="marvel_gray">#5A5A5A</color>
+    <color name="marvel_light_gray">#F5F5F5</color>
+    <color name="marvel_gold">#FFC107</color>
+
+    <color name="background_gradient_start">#1A1A2E</color>
+    <color name="background_gradient_end">#16213E</color>
+
+    <color name="status_bar">#000000</color>
+
+    <color name="transparent">#00000000</color>
+    <color name="semi_transparent">#80000000</color>
+</resources>

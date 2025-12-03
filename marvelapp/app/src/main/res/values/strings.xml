@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">MarvelApp</string>
+
+    <string name="login_title">Bienvenido</string>
+    <string name="login_subtitle">Ingresa a tu cuenta Marvel</string>
+    <string name="email_hint">Correo electrónico</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="register_link">¿No tienes cuenta? Regístrate</string>
+
+    <string name="register_title">Crear Cuenta</string>
+    <string name="name_hint">Nombre completo</string>
+    <string name="birth_date_hint">Fecha de nacimiento</string>
+    <string name="register_button">Registrarse</string>
+    <string name="login_link">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <string name="nav_home">Héroes</string>
+    <string name="nav_solicitar">Solicitar</string>
+    <string name="nav_config">Configuración</string>
+
+    <string name="search_hero">Buscar superhéroe...</string>
+
+    <string name="hero_detail_title">Detalles del Héroe</string>
+    <string name="comics_title">Comics</string>
+    <string name="series_title">Series</string>
+
+    <string name="select_comic">Selecciona un comic</string>
+    <string name="solicitar_button">Solicitar Comic</string>
+
+    <string name="logout_button">Cerrar Sesión</string>
+
+    <string name="error_empty_fields">Por favor completa todos los campos</string>
+    <string name="error_invalid_email">Correo electrónico inválido</string>
+    <string name="error_select_comic">Debes seleccionar un comic</string>
+
+</resources>

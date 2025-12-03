@@ -1,0 +1,31 @@
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/marvel_red</item>
+        <item name="colorPrimaryDark">@color/status_bar</item>
+        <item name="colorAccent">@color/marvel_gold</item>
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:windowBackground">@color/marvel_black</item>
+    </style>
+
+    <style name="MarvelButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/marvel_red</item>
+        <item name="android:textColor">@color/marvel_white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+    </style>
+
+    <style name="MarvelEditText" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/marvel_red</item>
+        <item name="hintTextColor">@color/marvel_gray</item>
+        <item name="android:textColorHint">@color/marvel_gray</item>
+    </style>
+
+    <style name="MarvelCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">8dp</item>
+        <item name="cardBackgroundColor">@color/marvel_white</item>
+    </style>
+</resources>
